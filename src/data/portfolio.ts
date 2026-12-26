@@ -236,24 +236,6 @@ export const leadership: Item[] = [
     summary:
       "The Dean of International Relations nominated me to lead a 65-member team across 4 verticals that oversees IIT Kharagpur's international activities. We garnered 250+ foreign training offers with total funding of INR 23M+ (a 58.6% year-on-year increase) from prestigious foreign universities. I also built the Django portal for the Foreign Training Program, and worked with the Office of International Relations on foreign internships and other initiatives, which helped improve the institute's QS rank to 205, a 10-rank jump. I organised Sur Jahan, with 6 international and 4 local bands, which drew 1,500+ attendees and boosted the institute's global outreach.",
   },
-  {
-    title: "Student Member",
-    subtitle: "Students' International Relations Cell, IIT Kharagpur",
-    badge: "SIR",
-    logo: "/logos/sirc.png",
-    period: "Aug 2024 – Jul 2025",
-    summary:
-      "I helped organise events such as FTPD and MS/PhD webinars to support the Office of International Relations in improving the QS ranking. We garnered 220+ foreign training offers with projects from foreign universities, backed by funding of over INR 14.5M. I was also part of the organising team for the on-campus round of the Hult Prize Competition for 2024-2025, and the institute reached QS rank 215 in 2026, a jump of 7.",
-  },
-  {
-    title: "Junior Associate",
-    subtitle: "Students' International Relations Cell, IIT Kharagpur",
-    badge: "SIR",
-    logo: "/logos/sirc.png",
-    period: "Jan 2024 – Aug 2024",
-    summary:
-      "I worked on newsletters, blog writing, interviews, brainstorming and catalogue creation, and helped organise an MS/PhD panel discussion, all to grow IIT Kharagpur's global presence and outreach.",
-  },
 ];
 
 export const skills = [
