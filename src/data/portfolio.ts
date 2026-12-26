@@ -220,20 +220,39 @@ export const competitions: Item[] = [
 export const leadership: Item[] = [
   {
     title: "Campus Director",
-    subtitle: "Hult Prize, IIT Kharagpur",
+    subtitle: "Hult Prize Foundation, IIT Kharagpur",
     badge: "HP",
     logo: "/logos/hult.png",
-    period: "TODO: add dates",
-    summary: "TODO: two or three sentences on what you led as Campus Director.",
+    period: "Sep 2025 – Jul 2026",
+    summary:
+      "I led operations for the Hult Prize OnCampus Round at IIT Kharagpur, managing 80+ competing teams, 4 judges and a budget of INR 100K+. I also ran 5+ publicity events headlined by last year's Hult Prize Global Winners alongside Forbes 30 Under 30 leaders, which drove an aggregate reach of 15K+.",
   },
   {
-    title: "Web Coordinator",
+    title: "Coordinator",
     subtitle: "Students' International Relations Cell, IIT Kharagpur",
     badge: "SIR",
     logo: "/logos/sirc.png",
-    period: "July 2025 – Present",
+    period: "Jul 2025 – Jul 2026",
     summary:
-      "The Dean of International Relations nominated me, from a team of 25+ student members, to coordinate the cell's international initiatives. I rolled out a secure Django portal for the Foreign Training Program that hosts 70+ projects and manages 8,500+ applications, including 3,000+ applications to 50+ universities. The program garnered 285+ foreign internship offers (up 29.5% year on year) backed by funding of 14.5 million to 20.63 million INR. I also worked with the Office of International Relations to improve the institute's global ranking, which reached QS 215 in 2025.",
+      "The Dean of International Relations nominated me to lead a 65-member team across 4 verticals that oversees IIT Kharagpur's international activities. We garnered 250+ foreign training offers with total funding of INR 23M+ (a 58.6% year-on-year increase) from prestigious foreign universities. I also built the Django portal for the Foreign Training Program, and worked with the Office of International Relations on foreign internships and other initiatives, which helped improve the institute's QS rank to 205, a 10-rank jump. I organised Sur Jahan, with 6 international and 4 local bands, which drew 1,500+ attendees and boosted the institute's global outreach.",
+  },
+  {
+    title: "Student Member",
+    subtitle: "Students' International Relations Cell, IIT Kharagpur",
+    badge: "SIR",
+    logo: "/logos/sirc.png",
+    period: "Aug 2024 – Jul 2025",
+    summary:
+      "I helped organise events such as FTPD and MS/PhD webinars to support the Office of International Relations in improving the QS ranking. We garnered 220+ foreign training offers with projects from foreign universities, backed by funding of over INR 14.5M. I was also part of the organising team for the on-campus round of the Hult Prize Competition for 2024-2025, and the institute reached QS rank 215 in 2026, a jump of 7.",
+  },
+  {
+    title: "Junior Associate",
+    subtitle: "Students' International Relations Cell, IIT Kharagpur",
+    badge: "SIR",
+    logo: "/logos/sirc.png",
+    period: "Jan 2024 – Aug 2024",
+    summary:
+      "I worked on newsletters, blog writing, interviews, brainstorming and catalogue creation, and helped organise an MS/PhD panel discussion, all to grow IIT Kharagpur's global presence and outreach.",
   },
 ];
 
