@@ -27,7 +27,7 @@ The form posts to `/api/contact` (Next.js route handler) and emails you through 
 Until the key is set, the form shows a message asking visitors to email you directly.
 
 ## Logos
-Logos live in `public/logos/` and are wired up through the `logo` field in `src/data/portfolio.ts`. NephroAI / Icertis and Insteasy still show initials: add their logo files and set `logo` to show them.
+Logos live in `public/logos/` and are wired up through the `logo` field in `src/data/portfolio.ts`. Hult Prize still shows initials: add its logo file and set `logo` to show it.
 
 ## Design
 Impeccable is installed in `.claude/` (`npx impeccable install`). Product context is in `PRODUCT.md`. After reloading Claude Code, try `/impeccable critique`, `/impeccable polish`, `/impeccable audit`.

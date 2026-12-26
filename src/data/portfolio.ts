@@ -69,8 +69,9 @@ export const experience: Item[] = [
   },
   {
     title: "Applied AI Engineering Intern",
-    subtitle: "NephroAI / Icertis, Remote",
+    subtitle: "NephroAI, Remote",
     badge: "NA",
+    logo: "/logos/nephroai.png",
     period: "Mar 2026 – May 2026",
     summary:
       "I built a multi-agent system (CrewAI / AutoGen, FastAPI) that triages Azure DevOps support tickets and resolves them automatically. I engineered GitHub MCP tools that work around a 30 requests-per-minute rate limit by batching calls in the prompt, and handled SSE timeouts. Retrieval on Azure AI Search lets it reuse past fixes for recurring tickets, which lowers LLM costs, and separate Planner, Explorer and Synthesizer agents keep answers grounded so the system does not hallucinate.",
@@ -88,6 +89,7 @@ export const experience: Item[] = [
     title: "Full Stack Developer",
     subtitle: "Insteasy",
     badge: "IE",
+    logo: "/logos/insteasy.png",
     period: "June 2024 – Nov 2024",
     summary:
       "I worked on the backend of Insteasy, a SaaS platform for managing academic institutions. I built the Django models for a forum where students post doubts with attachments and tags, REST APIs that let tutors pull subjects and questions to create custom or automatic quizzes, and a notice board with filters by course, batch or student. I tested the APIs with Postman.",
