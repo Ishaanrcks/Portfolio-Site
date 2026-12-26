@@ -222,6 +222,7 @@ export const leadership: Item[] = [
     title: "Campus Director",
     subtitle: "Hult Prize, IIT Kharagpur",
     badge: "HP",
+    logo: "/logos/hult.png",
     period: "TODO: add dates",
     summary: "TODO: two or three sentences on what you led as Campus Director.",
   },
@@ -229,7 +230,7 @@ export const leadership: Item[] = [
     title: "Web Coordinator",
     subtitle: "Students' International Relations Cell, IIT Kharagpur",
     badge: "SIR",
-    logo: "/logos/iitkgp.svg",
+    logo: "/logos/sirc.png",
     period: "July 2025 – Present",
     summary:
       "The Dean of International Relations nominated me, from a team of 25+ student members, to coordinate the cell's international initiatives. I rolled out a secure Django portal for the Foreign Training Program that hosts 70+ projects and manages 8,500+ applications, including 3,000+ applications to 50+ universities. The program garnered 285+ foreign internship offers (up 29.5% year on year) backed by funding of 14.5 million to 20.63 million INR. I also worked with the Office of International Relations to improve the institute's global ranking, which reached QS 215 in 2025.",
