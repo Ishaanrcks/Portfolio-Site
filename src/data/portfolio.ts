@@ -36,7 +36,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/ishan-yash-79219b186/",
     resume: "/resume.pdf", // TODO: drop your resume at public/resume.pdf
   },
-  photo: "", // TODO: put image in /public and set e.g. "/me.jpg" (shown in hero when set)
+  photo: "/me.jpg",
 };
 
 export const experience: Item[] = [

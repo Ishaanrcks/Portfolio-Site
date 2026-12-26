@@ -46,7 +46,7 @@ export function Hero() {
         </div>
         <motion.div variants={item} className="flex justify-center md:justify-end">
           {profile.photo ? (
-            <Image src={profile.photo} alt={`Portrait of ${profile.name}`} width={360} height={360} priority className="h-64 w-64 rounded-3xl object-cover md:h-80 md:w-80" />
+            <Image src={profile.photo} alt={`Portrait of ${profile.name}`} width={720} height={900} priority className="aspect-[4/5] w-64 rounded-3xl border border-line object-cover object-top shadow-[0_18px_40px_-18px_rgba(23,23,23,0.35)] md:w-80" />
           ) : (
             <AgentGraph />
           )}
